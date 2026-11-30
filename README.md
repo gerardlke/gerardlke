@@ -17,8 +17,10 @@ I build backend systems, cloud infrastructure, and applied AI software designed 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/gerardlke/Project-Onion">Project Onion</a></strong> &nbsp;(<a href="https://project-onion-six.vercel.app">live</a>)<br />
-      <sub>NUS Orbital &middot; Apollo 11</sub>
+      <strong><a href="https://github.com/gerardlke/Project-Onion">Project Onion</a></strong><br />
+      <sub>NUS Orbital &middot; Apollo 11</sub><br /><br />
+      <a href="https://project-onion-six.vercel.app"><img alt="Project Onion Demo Status" src="https://img.shields.io/website?url=https%3A%2F%2Fproject-onion-six.vercel.app&style=flat-square&label=demo&up_message=online&down_message=offline&color=2da44e&labelColor=24292f" /></a>
+      <img alt="Last Commit" src="https://img.shields.io/github/last-commit/gerardlke/Project-Onion?style=flat-square&label=updated&color=30363d&labelColor=161b22" />
       <p>
         Turns uploaded study notes into an interactive 3D concept graph. Extracts idea-level concepts rather than surface keywords, maps semantic embeddings into a spatial view, and backs a grounded RAG chat.
       </p>
@@ -26,7 +28,8 @@ I build backend systems, cloud infrastructure, and applied AI software designed 
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/ziheng119/veasna">Veasna</a></strong><br />
-      <sub>Offline-First Clinic Platform</sub>
+      <sub>Offline-First Clinic Platform</sub><br /><br />
+      <img alt="Last Commit" src="https://img.shields.io/github/last-commit/ziheng119/veasna?style=flat-square&label=updated&color=30363d&labelColor=161b22" />
       <p>
         Patient screening and clinic operations built to run without internet. One host laptop serves registration, multi-station queues, TB red-flag alerts, referrals, and pharmacy stock over a local router.
       </p>
@@ -36,7 +39,8 @@ I build backend systems, cloud infrastructure, and applied AI software designed 
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/s0haiz/mc-donald-parser">LogIQ</a></strong><br />
-      <sub>Micron @ AISG NAISC 2026</sub>
+      <sub>Micron @ AISG NAISC 2026</sub><br /><br />
+      <img alt="Last Commit" src="https://img.shields.io/github/last-commit/s0haiz/mc-donald-parser?style=flat-square&label=updated&color=30363d&labelColor=161b22" />
       <p>
         Semiconductor log normalizer across seven formats (JSON, XML, CSV, Parquet, syslog, plain-text, custom binary MCRN). Uses a deterministic alias-to-fuzzy-to-LLM cascade with confidence scores and a review queue so nothing fails silently.
       </p>
@@ -44,7 +48,8 @@ I build backend systems, cloud infrastructure, and applied AI software designed 
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/gerardlke/jarvis">Jarvis</a></strong><br />
-      <sub>Local Multimodal Assistant</sub>
+      <sub>Local Multimodal Assistant</sub><br /><br />
+      <img alt="Last Commit" src="https://img.shields.io/github/last-commit/gerardlke/jarvis/dev?style=flat-square&label=updated&color=30363d&labelColor=161b22" />
       <p>
         Event-driven assistant combining real-time gesture recognition, voice activity detection, speech-to-text, and a modular control loop. Built from scratch with no external LLM APIs.
       </p>
@@ -82,9 +87,9 @@ I build backend systems, cloud infrastructure, and applied AI software designed 
 ### Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,java,fastapi,react,nextjs,postgres,aws,docker,tensorflow&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,java,fastapi,react,nextjs,postgres,aws,docker,tensorflow&theme=light" />
-  <img alt="Python, TypeScript, Java, FastAPI, React, Next.js, PostgreSQL, AWS, Docker, TensorFlow" src="https://skillicons.dev/icons?i=py,ts,java,fastapi,react,nextjs,postgres,aws,docker,tensorflow&theme=dark" height="40" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjava%2Cfastapi%2Creact%2Cnextjs%2Cpostgres%2Caws%2Cdocker%2Ctensorflow&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjava%2Cfastapi%2Creact%2Cnextjs%2Cpostgres%2Caws%2Cdocker%2Ctensorflow&theme=light" />
+  <img alt="Python, TypeScript, Java, FastAPI, React, Next.js, PostgreSQL, AWS, Docker, TensorFlow" src="https://skillicons.dev/icons?i=py%2Cts%2Cjava%2Cfastapi%2Creact%2Cnextjs%2Cpostgres%2Caws%2Cdocker%2Ctensorflow&theme=dark" height="44" />
 </picture>
 
 <sub>Also working with: SQL &middot; YOLO &middot; Hybrid RAG &middot; Computer Vision</sub>
@@ -93,8 +98,33 @@ I build backend systems, cloud infrastructure, and applied AI software designed 
 
 ### Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=gerardlke&bg_color=0d1117&color=8b949e&line=e6edf3&point=58a6ff&area=true&area_color=58a6ff&hide_border=true&height=220&custom_title=Commit%20Activity" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=gerardlke&bg_color=ffffff&color=57606a&line=24292f&point=0969da&area=true&area_color=0969da&hide_border=true&height=220&custom_title=Commit%20Activity" />
-  <img alt="Commit Activity" src="https://github-readme-activity-graph.vercel.app/graph?username=gerardlke&bg_color=0d1117&color=8b949e&line=e6edf3&point=58a6ff&area=true&area_color=58a6ff&hide_border=true&height=220&custom_title=Commit%20Activity" width="100%" />
-</picture>
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=gerardlke&background=0d1117&border=21262d&stroke=21262d&ring=58a6ff&fire=58a6ff&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&border_radius=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=gerardlke&background=f6f8fa&border=d0d7de&stroke=d0d7de&ring=0969da&fire=0969da&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=0969da&sideLabels=57606a&dates=57606a&border_radius=10" />
+    <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=gerardlke&background=0d1117&border=21262d&stroke=21262d&ring=58a6ff&fire=58a6ff&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&border_radius=10" height="165" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=gerardlke&layout=compact&bg_color=0d1117&border_color=21262d&title_color=f0f6fc&text_color=8b949e&border_radius=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=gerardlke&layout=compact&bg_color=f6f8fa&border_color=d0d7de&title_color=1f2328&text_color=57606a&border_radius=10" />
+    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gerardlke&layout=compact&bg_color=0d1117&border_color=21262d&title_color=f0f6fc&text_color=8b949e&border_radius=10" height="165" />
+  </picture>
+</p>
+
+#### Recent Activity
+
+<!-- RECENT_ACTIVITY:START -->
+- `2026-11-26` &nbsp; Pushed to **[ziheng119/veasna](https://github.com/ziheng119/veasna)**
+- `2026-11-26` &nbsp; Opened [#34](https://github.com/ziheng119/veasna/pull/34) in **[ziheng119/veasna](https://github.com/ziheng119/veasna)**
+- `2026-11-26` &nbsp; Opened [#33](https://github.com/ziheng119/veasna/pull/33) in **[ziheng119/veasna](https://github.com/ziheng119/veasna)**
+- `2026-11-13` &nbsp; Pushed to **[ziheng119/veasna](https://github.com/ziheng119/veasna)**
+- `2026-11-13` &nbsp; Opened [#31](https://github.com/ziheng119/veasna/pull/31) in **[ziheng119/veasna](https://github.com/ziheng119/veasna)**
+
+<sub>Auto-updated via GitHub Actions</sub>
+<!-- RECENT_ACTIVITY:END -->
+
+#### Recent Activity
+
+<!-- RECENT_ACTIVITY:START -->
+<!-- RECENT_ACTIVITY:END -->
