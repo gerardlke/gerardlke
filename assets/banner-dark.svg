@@ -1,42 +1,62 @@
-<svg width="900" height="176" viewBox="0 0 900 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="148" viewBox="0 0 900 148" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="glow" cx="84%" cy="32%" r="48%">
-      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.14" />
+    <radialGradient id="glowBlue" cx="82%" cy="24%" r="48%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.16" />
       <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
     </radialGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#30363D" fill-opacity="0.7" />
+    <radialGradient id="glowTeal" cx="92%" cy="82%" r="36%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58A6FF" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363D" fill-opacity="0.65" />
     </pattern>
-    <linearGradient id="fadeMask" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="gridFade" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#0D1117" stop-opacity="1" />
-      <stop offset="55%" stop-color="#0D1117" stop-opacity="1" />
+      <stop offset="48%" stop-color="#0D1117" stop-opacity="1" />
       <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
     </linearGradient>
-    <clipPath id="cardClip">
-      <rect x="1" y="1" width="898" height="174" rx="12" />
+    <clipPath id="bannerClip">
+      <rect x="1" y="1" width="898" height="146" rx="14" />
     </clipPath>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <rect x="1" y="1" width="898" height="174" rx="12" fill="#0D1117" />
-    <rect x="520" y="1" width="379" height="174" fill="url(#grid)" />
-    <rect x="520" y="1" width="220" height="174" fill="url(#fadeMask)" />
-    <rect x="1" y="1" width="898" height="174" fill="url(#glow)" />
+  <g clip-path="url(#bannerClip)">
+    <rect x="1" y="1" width="898" height="146" rx="14" fill="#0D1117" />
+    <rect x="480" y="1" width="419" height="146" fill="url(#dotGrid)" />
+    <rect x="480" y="1" width="240" height="146" fill="url(#gridFade)" />
+    <rect x="1" y="1" width="898" height="146" fill="url(#glowBlue)" />
+    <rect x="1" y="1" width="898" height="146" fill="url(#glowTeal)" />
 
-    <line x1="44" y1="42" x2="62" y2="42" stroke="#58A6FF" stroke-width="2" stroke-linecap="round" />
+    <!-- Minimalist right-side node motif -->
+    <g opacity="0.45">
+      <line x1="712" y1="44" x2="778" y2="34" stroke="#58A6FF" stroke-width="1" stroke-opacity="0.45" />
+      <line x1="778" y1="34" x2="836" y2="68" stroke="#2DD4BF" stroke-width="1" stroke-opacity="0.45" />
+      <line x1="712" y1="44" x2="758" y2="96" stroke="#58A6FF" stroke-width="1" stroke-opacity="0.35" />
+      <line x1="758" y1="96" x2="836" y2="68" stroke="#2DD4BF" stroke-width="1" stroke-opacity="0.4" />
+      <line x1="758" y1="96" x2="818" y2="118" stroke="#8B949E" stroke-width="1" stroke-opacity="0.35" />
+      <circle cx="712" cy="44" r="3" fill="#58A6FF" />
+      <circle cx="778" cy="34" r="3.5" fill="#79C0FF" />
+      <circle cx="836" cy="68" r="4" fill="#2DD4BF" />
+      <circle cx="758" cy="96" r="3" fill="#58A6FF" />
+      <circle cx="818" cy="118" r="2.5" fill="#8B949E" />
+    </g>
 
-    <text x="72" y="46" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.4">
-      gerardlke / singapore
-    </text>
+    <!-- Left accent bar -->
+    <rect x="40" y="42" width="3.5" height="64" rx="2" fill="url(#accentBar)" />
 
-    <text x="44" y="96" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="600" letter-spacing="-0.8">
+    <!-- Typography -->
+    <text x="58" y="75" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="600" letter-spacing="-0.8">
       Gerard Lum
     </text>
-
-    <text x="44" y="128" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">
-      NUS Computer Science  ·  Backend Systems, AWS &amp; Applied AI
+    <text x="58" y="104" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">
+      NUS Computer Science  ·  Backend Systems, Cloud &amp; Applied AI
     </text>
   </g>
 
-  <rect x="1" y="1" width="898" height="174" rx="12" stroke="#21262D" stroke-width="1" />
+  <rect x="1" y="1" width="898" height="146" rx="14" stroke="#21262D" stroke-width="1" />
 </svg>
